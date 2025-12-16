@@ -1,0 +1,11 @@
+1 passo: Abrir o node.js command prompt
+cd C: (a pasta que voce deixou o seu projeto)
+
+2 passo: rode o comando: npm init -y
+
+depois rode: npm install express
+
+
+3 passo:  rode: node server.js
+
+Assim o chatbot ira iniciar e gerar um qrcode que voce irá conectar no seu Whatsapp
